@@ -22,3 +22,6 @@ run
 ```bash
 python sudoku_solver.py
 ```
+
+
+<img width="522" height="316" alt="image" src="https://github.com/user-attachments/assets/cec7100f-c4ae-457a-988f-7d979b571ed6" />
